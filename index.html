@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Intensamente</title>
+
+<link rel="stylesheet" href="canvas.css">
+
+<link rel="manifest" href="manifest.json">
+
+<script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.js"></script>
+
+</head>
+
+<body>
+
+<div id="juego"></div>
+
+<script src="main.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("service-worker.js")
+      .then(reg => console.log("Service Worker registrado", reg))
+      .catch(err => console.log("Error al registrar SW:", err));
+  });
+}
+</script>
+
+</body>
+</html>
